@@ -96,7 +96,6 @@ provider_config = existing.get("providers", {}).get("E-infra", {})
 new_provider = {
     "baseUrl": provider_config.get("baseUrl", "https://llm.ai.e-infra.cz/v1/"),
     "api": provider_config.get("api", "openai-completions"),
-    "apiKey": provider_config.get("apiKey", ""),
     "models": models,
 }
 
